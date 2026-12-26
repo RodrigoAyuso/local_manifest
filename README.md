@@ -1,18 +1,18 @@
-Manifest for Android Nougat / LineageOS 15.1
+Manifest for TWRP 3.7.0_9
 ====================================
 Project M4|L5 / Project U0|L7 / Project V1|L1II / Project Vee3|L3II
 
 ---
 
-To initialize LineageOS 15.1 Repo:
+To initialize TWRP Repo:
 
-    repo init -u https://github.com/LineageOS/android.git -b lineage-15.1 --git-lfs -g all,-notdefault,-darwin 
+    repo init --depth=1 -u https://github.com/minimal-manifest-twrp/platform_manifest_twrp_omni.git -b twrp-9.0
 
 ---
 
 To initialize Manifest for all devices:
 
-    curl --create-dirs -L -o .repo/local_manifests/local_manifest.xml -O -L https://raw.github.com/RodrigoAyuso/local_manifest/lineage-15.1/local_manifest.xml
+    curl --create-dirs -L -o .repo/local_manifests/local_manifest.xml -O -L https://raw.github.com/RodrigoAyuso/local_manifest/TWRP-9.0/local_manifest.xml
 
 ---
 
@@ -36,22 +36,26 @@ If Jack run out of memory <http://wiki.lineageos.org/mako_build.html#configure-j
 
 To build for L5:
 
-    brunch e610
+    breakfast e610
+    make recoveryimage
 
 ---
 
 To build for L7:
 
-    brunch p700
+    breakfast p700
+    make recoveryimage
 
 ---
 
 To build for L1II:
 
-    brunch v1
+    breakfast v1
+    make recoveryimage
 
 ---
 
 To build for L3II:
 
-    brunch vee3
+    breakfast vee3
+    make recoveryimage
