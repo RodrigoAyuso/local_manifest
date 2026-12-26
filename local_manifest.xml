@@ -11,14 +11,16 @@
 	<project path="hardware/qcom/media-caf/msm7x27a" name="android_hardware_qcom_media-caf_msm7x27a" revision="cm-14.1" remote="ra" />
 	<!-- RIL Legacy -->
 	<project path="hardware/ril-legacy" name="android_hardware_ril-legacy" revision="cm-14.1" remote="ra" />
+	<!-- MediaProvider (missing from the crDroid manifest) -->
+	<project path="packages/providers/MediaProvider" name="crdroid-classic/android_packages_providers_MediaProvider" revision="7.1" remote="crdroid" />
 	<!-- Common Project -->
 	<project path="kernel/lge/msm7x27a-common" name="lge-kernel-lproj" revision="android-msm-3.4-mm" remote="ra" />
 	<project path="vendor/lge" name="proprietary_vendor_lge" revision="cm-14.1" remote="ra" />
-	<project path="device/lge/msm7x27a-common" name="android_device_lge_msm7x27a-common" revision="cm-14.1" remote="ra" />
+	<project path="device/lge/msm7x27a-common" name="android_device_lge_msm7x27a-common" revision="7.1" remote="ra" />
 	<!-- First Generation devices -->
 	<project path="device/lge/e610" name="android_device_lge_e610" revision="cm-14.1" remote="thlg" />
 	<project path="device/lge/p700" name="android_device_lge_p700" revision="cm-14.1" remote="thlg" />
 	<!-- Second Generation devices -->
-	<project path="device/lge/v1" name="android_device_lge_v1" revision="cm-14.1" remote="ra" />
-	<project path="device/lge/vee3" name="android_device_lge_vee3" revision="cm-14.1" remote="ra" />
+	<project path="device/lge/v1" name="android_device_lge_v1" revision="7.1" remote="ra" />
+	<project path="device/lge/vee3" name="android_device_lge_vee3" revision="7.1" remote="ra" />
 </manifest>
