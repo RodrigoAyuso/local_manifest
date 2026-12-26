@@ -3,6 +3,8 @@
 	<!-- Remote names -->
 	<remote name="thlg" fetch="https://github.com/TeamHackLG/" />
 	<remote name="ra" fetch="https://github.com/RodrigoAyuso/" />
+	<!-- Skia: removed by the minimal TWRP manifest, but Soong still needs it -->
+	<project path="external/skia" name="android_external_skia" revision="android-9.0" remote="omnirom" />
 	<!-- Adreno STLPort -->
 	<project path="external/stlport" name="android_external_stlport" revision="lineage-15.1" remote="ra" />
 	<!-- MSM7x27a HAL -->
@@ -11,13 +13,10 @@
 	<!-- RIL Legacy -->
 	<project path="hardware/ril-legacy" name="android_hardware_ril-legacy" revision="lineage-15.1" remote="ra" />
 	<!-- Common Project -->
-	<project path="kernel/lge/msm7x27a-common" name="lge-kernel-lproj" revision="lineage-15.1" remote="ra" />
+	<project path="kernel/lge/msm7x27a-common" name="lge-kernel-lproj" revision="twrp-9.0" remote="ra" />
 	<project path="vendor/lge" name="proprietary_vendor_lge" revision="lineage-15.1" remote="ra" />
-	<project path="device/lge/msm7x27a-common" name="android_device_lge_msm7x27a-common" revision="lineage-15.1" remote="ra" />
-	<!-- First Generation devices -->
-	<project path="device/lge/e610" name="android_device_lge_e610" revision="lineage-15.1" remote="ra" />
-	<project path="device/lge/p700" name="android_device_lge_p700" revision="lineage-15.1" remote="ra" />
+	<project path="device/lge/msm7x27a-common" name="android_device_lge_msm7x27a-common" revision="twrp-9.0" remote="ra" />
 	<!-- Second Generation devices -->
-	<project path="device/lge/v1" name="android_device_lge_v1" revision="lineage-15.1" remote="ra" />
-	<project path="device/lge/vee3" name="android_device_lge_vee3" revision="lineage-15.1" remote="ra" />
+	<project path="device/lge/v1" name="android_device_lge_v1" revision="twrp-9.0" remote="ra" />
+	<project path="device/lge/vee3" name="android_device_lge_vee3" revision="twrp-9.0" remote="ra" />
 </manifest>
